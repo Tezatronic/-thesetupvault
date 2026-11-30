@@ -498,6 +498,16 @@
         "mobile workstation cooling"
       ],
       "rationale": "Focuses on mobility and travel scenarios, a search intent not covered by existing buying guides or office‑only use cases."
+    },
+    {
+      "angle": "continuous-power-and-battery-health",
+      "focus": "A guide to safely using a rechargeable mini USB desk fan as an always-plugged-in desktop fixture without degrading the lithium-ion battery or overloading USB hubs.",
+      "keywords": [
+        "can you leave rechargeable desk fan plugged in",
+        "use usb desk fan while charging",
+        "rechargeable fan battery health desktop"
+      ],
+      "rationale": "Focuses on electrical safety, pass-through power, and battery longevity for stationary setups rather than cooling performance, travel, or acoustics."
     }
   ]
 }
