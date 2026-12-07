@@ -162,6 +162,16 @@
         "desk emi cable routing"
       ],
       "rationale": "Targets signal integrity and audio-visual troubleshooting rather than aesthetics, airflow, mobility, or physical desk ergonomics."
+    },
+    {
+      "angle": "articulating-monitor-arm-cable-routing",
+      "focus": "How to bundle and route display and power cords along articulating monitor arms using reusable cable ties to prevent port strain and maintain full rotational range of motion.",
+      "keywords": [
+        "monitor arm cable management",
+        "route cables on monitor mount",
+        "monitor mount cable ties"
+      ],
+      "rationale": "Focuses on dynamic articulation and mechanical tension relief along movable monitor arms rather than static under-desk routing, vertical standing-desk transitions, or hybrid teardown."
     }
   ],
   "monitor-stand": [
