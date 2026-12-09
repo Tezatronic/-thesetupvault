@@ -220,6 +220,17 @@
         "monitor riser heat management"
       ],
       "rationale": "Focuses on thermal management, a search intent not covered by existing ergonomic, space‑saving, or storage angles"
+    },
+    {
+      "angle": "standing-desk-wobble-reduction",
+      "focus": "How switching to a rigid freestanding monitor stand eliminates distracting screen bounce and typing vibrations common with clamp-on arms on motorized standing desks.",
+      "keywords": [
+        "monitor shake standing desk",
+        "stop monitor wobble while typing",
+        "standing desk monitor vibration",
+        "stable monitor riser standing desk"
+      ],
+      "rationale": "Focuses on dynamic motion stability and typing vibration dampening on sit-stand desks, targeting a technical annoyance separate from static ergonomics, surface integrity, or storage."
     }
   ],
   "desk-organizer": [
