@@ -278,6 +278,17 @@
         "personalized office accessories"
       ],
       "rationale": "Focuses on creative customization, a search intent not covered by existing buying, minimalist, portable, or productivity angles."
+    },
+    {
+      "angle": "ventilated-device-charging-station",
+      "focus": "How to configure a tiered mesh organizer as a breathable multi-device charging hub and vertical laptop dock to keep hardware cool and cords organized.",
+      "keywords": [
+        "ventilated laptop desk storage",
+        "mesh charging station organizer",
+        "multi device desk dock",
+        "laptop storage rack desk"
+      ],
+      "rationale": "Shifts search intent entirely away from paperwork management and mobile work kits to hardware storage, leveraging the mesh wireframe specifically for electronic heat dissipation and device cable routing."
     }
   ],
   "desk-pad": [
