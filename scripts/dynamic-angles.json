@@ -335,6 +335,16 @@
         "writing mat for desk"
       ],
       "rationale": "Targets an analog paperwork and penmanship search intent rather than computer peripheral use, acoustics, or spill protection."
+    },
+    {
+      "angle": "glass-desk-optimization",
+      "focus": "How a PU leather desk pad solves the specific functional pain points of glass desks by restoring optical mouse tracking, insulating against cold glass, and eliminating reflective glare.",
+      "keywords": [
+        "desk pad for glass desk",
+        "mouse pad for glass top desk",
+        "cold glass desk solution"
+      ],
+      "rationale": "Addresses the unique technical and tactile limitations of glass tabletops—specifically optical sensor tracking failure and surface chill—rather than general spill resistance, sizing, or writing ergonomics."
     }
   ],
   "usb-hub": [
