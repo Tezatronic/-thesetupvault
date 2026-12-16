@@ -392,6 +392,16 @@
         "USB 3.2 hub speed"
       ],
       "rationale": "Focuses on bandwidth optimization, a different intent from buying, troubleshooting, or use‑case guides already covered."
+    },
+    {
+      "angle": "under-desk-usb-hub-mounting-guide",
+      "focus": "A practical guide to securely mounting and cable-managing a high-port powered USB hub beneath your desktop for an invisible, clutter-free workspace.",
+      "keywords": [
+        "under desk usb hub",
+        "mount usb hub under desk",
+        "clean desk usb hub cable management"
+      ],
+      "rationale": "Focuses on physical desk ergonomics and aesthetic cable concealment rather than peripheral data bandwidth, backup workflows, or hardware troubleshooting."
     }
   ],
   "webcam": [
