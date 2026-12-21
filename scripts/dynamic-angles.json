@@ -507,6 +507,17 @@
         "USB‑C rechargeable keyboard mouse"
       ],
       "rationale": "Targets the travel/remote‑work use‑case, a search intent not covered by existing buying, ergonomic, security, or multi‑device guides."
+    },
+    {
+      "angle": "maintenance-and-longevity-guide",
+      "focus": "A step‑by‑step guide on cleaning, firmware updating, battery replacement, and other upkeep tips to extend the lifespan of a wireless keyboard‑mouse combo for home‑office users.",
+      "keywords": [
+        "wireless keyboard maintenance",
+        "keyboard mouse battery life tips",
+        "firmware update wireless peripherals",
+        "cleaning wireless keyboard and mouse"
+      ],
+      "rationale": "Addresses upkeep and longevity, a distinct search intent not covered by existing buying, ergonomic, security, or travel guides."
     }
   ],
   "wireless-charger-pad": [
