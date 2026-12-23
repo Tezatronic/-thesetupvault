@@ -560,6 +560,16 @@
         "ergonomic desk setup with charging mouse pad"
       ],
       "rationale": "Focuses on desk organization and ergonomics, a search intent not addressed in existing guides."
+    },
+    {
+      "angle": "sensor-interference-and-latency",
+      "focus": "A technical explainer addressing whether the electromagnetic induction coils in a wireless charging mouse pad cause cursor jitter, tracking dropouts, or 2.4GHz signal interference with optical and wireless mice.",
+      "keywords": [
+        "wireless charging mouse pad interference",
+        "wireless charger mouse lag",
+        "does qi charging affect mouse sensor"
+      ],
+      "rationale": "Unlike layout, cleaning, or power-delivery guides, this targets peripheral performance concerns regarding electromagnetic induction and wireless signal integrity on the mousing surface."
     }
   ],
   "mini-desktop-fan": [
