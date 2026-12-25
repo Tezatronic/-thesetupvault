@@ -614,6 +614,16 @@
         "rechargeable fan battery health desktop"
       ],
       "rationale": "Focuses on electrical safety, pass-through power, and battery longevity for stationary setups rather than cooling performance, travel, or acoustics."
+    },
+    {
+      "angle": "sweaty-hands-peripheral-cooling",
+      "focus": "How to position a mini desk fan for low-intensity hand airflow to stop palm sweat and peripheral slip without causing joint stiffness or dry skin.",
+      "keywords": [
+        "desk fan for sweaty hands",
+        "stop sweaty palms typing",
+        "sweaty hands mouse grip desk fan"
+      ],
+      "rationale": "Focuses on tactile peripheral grip and hand ergonomics rather than room cooling, laptop thermals, or call acoustics."
     }
   ]
 }
