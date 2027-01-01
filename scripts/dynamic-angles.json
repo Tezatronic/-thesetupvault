@@ -196,6 +196,17 @@
         "monitor mount cable ties"
       ],
       "rationale": "Focuses on dynamic articulation and mechanical tension relief along movable monitor arms rather than static under-desk routing, vertical standing-desk transitions, or hybrid teardown."
+    },
+    {
+      "angle": "renter-friendly-no-drill-cable-management",
+      "focus": "How to secure and route under-desk cables along desk frame legs and crossbeams using reusable ties without drilling screw holes or relying on surface-damaging adhesive clips.",
+      "keywords": [
+        "renter friendly cable management",
+        "no drill desk cable management",
+        "cable management without adhesive",
+        "damage free desk cable routing"
+      ],
+      "rationale": "Focuses specifically on damage-free cord anchoring for leased desks and rental spaces, targeting users who cannot drill mounting holes or risk peeling finishes with sticky adhesive channels."
     }
   ],
   "monitor-stand": [
